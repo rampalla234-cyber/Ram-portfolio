@@ -1,0 +1,46 @@
+# Ram Palla — Digital Marketing Executive (SEO, AEO, GEO, LLMO, ASO & Paid Growth)
+
+> Portfolio, case studies, and execution playbooks of Ram Palla — Digital Marketing Executive with 5+ years of experience (2019–Present) across Technical SEO, AEO/GEO/LLMO, App Store Optimization (ASO), Google App & Search Campaigns, and Meta Ads.
+
+## Core Identity & Contact
+- Name: Ram Palla
+- Role: Digital Marketing Executive
+- Experience: 5+ years (2019 – Present)
+- Location: Pattikonda, Kurnool, Andhra Pradesh - 518380, India
+- Phone / WhatsApp: +91 9724482836
+- Email: rampalla234@gmail.com
+- Education:
+  - Master of Computer Application (MCA), Gujarat Technology University (2017 – 2019)
+  - Bachelor of Computer Application (BCA), Veer Narmad South Gujarat University (2014 – 2017)
+- Languages: English, Telugu, Hindi, Gujarati
+
+## Verified Performance Benchmarks
+- App Installs Scaled: +150% (Prelax Infotech, 2020–2023) and +120% (Earmarrk, 2024–2025)
+- Cost Per Install (CPI) Reduction: 40% to 50% lower CPI (Prelax Infotech)
+- ROAS Improvement: +35% Target ROAS lift (Prelax Infotech) and +30% ROAS lift (Earmarrk)
+- Organic Google Ranking Velocity: SEO blogs ranked on Google within 20 days; website pages ranked within 3 months (ProjectTree Infotech, 2025–Present)
+- Paid Media Channels: Google App Campaigns (Installs, In-App Purchases, Target ROAS), Google Search Ads, Meta Facebook & Instagram Ads (Sales B2B & B2C, Lead Generation, Brand Awareness, WhatsApp objectives)
+
+## Work History
+- 2025 – Present: Digital Marketing Executive at ProjectTree Infotech
+- 2025 – 2025: Digital Marketing Executive at Pursuit Industries Private Limited
+- 2024 – 2025: ASO Executive at Earmarrk
+- 2020 – 2023: SEO & ASO Executive at Prelax Infotech
+- 2019 – 2020: SEO Analyst at ForeFront Infotech
+
+## Site Directory
+- Home: /
+- Services: /services
+- Scroll-Tracked Portfolio & Case Studies: /portfolio
+- About & Credentials: /about
+- Marketing Playbooks & Blog: /blog
+  - /blog/seo-vs-aeo-vs-geo-vs-llmo-complete-guide
+  - /blog/technical-seo-checklist-core-web-vitals-crawl-indexing
+  - /blog/how-long-does-seo-take-20-day-blogs-vs-90-day-pages
+  - /blog/aso-and-google-app-campaigns-lower-cpi-scale-installs
+  - /blog/google-app-campaigns-tcpi-to-target-roas-playbook
+  - /blog/meta-click-to-whatsapp-ads-b2b-lead-generation-roas
+- Free Tools & Checklists (CPI/ROAS Calculator): /resources
+- Full Curriculum Vitae / Resume: /resume
+- Original Resume PDF: /Ram-Palla-Resume.pdf
+- Contact: /contact
